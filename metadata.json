@@ -1,0 +1,6 @@
+{
+  "name": "Análisis de Factibilidad y Stock",
+  "description": "Dashboard interactivo para evaluar la factibilidad de fabricación de faros y ópticas según el stock de componentes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
